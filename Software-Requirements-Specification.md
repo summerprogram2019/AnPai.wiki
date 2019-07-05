@@ -26,8 +26,11 @@
 ## Use Case ...
 
 # User Stories
-## Student
-As a 21 year old university student on a short overseas visit, I want to experience as much of China’s food culture as possible on a limited budget. I need an easy way to find good value restaurants (good food for a reasonable price) and within walking distance of my location.
+## Student 1
+David is a 22-year-old international student studying in china. David was out one night sitting in a bar, he was trying to order but the language barrier was a problem. The waiter showed him the app AnPai for him to download. That made ordering and planning on where to go so much easier.
+
+## Student 2
+Gabi is 21 year old university student on a short overseas visit. She wants to experience as much of China’s food culture as possible on a limited budget. She googled apps to help her find good value restaurants and within walking distance of my location.
 
 ## Middle-Aged
 As a 45 year old high school teacher on vacation in China with my family, I want to find nice restaurants with great service and food. Speaking limited Chinese means its hard to avoid dishes that my family will not enjoy (e.g. too spicy, food allergies). A translated menu avoids a lot of the difficulties associated with ordering Chinese dishes.
