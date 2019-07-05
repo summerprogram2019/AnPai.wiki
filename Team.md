@@ -13,7 +13,7 @@
 4. __Other Groups:__ Give opinions and ideas on our work
 
 # Team Values
-*__Common Goal__
+*__Common Goal__: Our team goal is to provide people with the best service for finding restaurants in China.
 *__Efficiancy__
 *__Collaboration__
 *__Communication__
