@@ -6,6 +6,8 @@
 * __Aaron__: Programmer
 * __Ahmed__: Marketing Manager
 
+Note: for more indepth role descriptions see [Team Roles](https://github.com/summerprogram2019/AnPai/wiki/Team-Roles "Title").
+
 # Client
 1. __Consumers:__ Tourists and English speakers living in China
 2. __Potential Investors:__ Potentially invest in out idea/company
