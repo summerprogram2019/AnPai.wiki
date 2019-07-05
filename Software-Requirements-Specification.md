@@ -1,7 +1,7 @@
 # Risk Status
 ## Risk Table
 |   Ref   |                                             Risk                                            | Probability | Impact |
-|:-------:|:-------------------------------------------------------------------------------------------:|:-----------:|:------:|
+|-------|-------------------------------------------------------------------------------------------|-----------|------|
 |         |                                         __Requirements__                                        |             |        |
 | Risk 1  | Requirements not leading to the product the customer has in mind                            | 3           | 4      |
 | Risk 2  | Requirements is changing all the time                                                       | 4           | 2      |
