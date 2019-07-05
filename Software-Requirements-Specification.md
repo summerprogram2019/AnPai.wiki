@@ -27,9 +27,9 @@
 |         |                                           __Capital__                                           |             |        |
 | Risk 20 | Lack of capital support                                                                     | 4           | 4      |
 | Risk 21 | Unclear capital goals                                                                       | 3           | 3      |
-|         |                                           __Politic__                                           |             |        |
+|         |                                           __Political__                                           |             |        |
 | Risk 22 | National policy                                                                             | 3           | 4      |
-| Risk 23 | Politics and different laws,tax causing a problem for the program                           | 3           | 4      |
+| Risk 23 | Politics and different laws, tax causing a problem for the program                           | 3           | 4      |
 
 ## Risk Matrix
 
