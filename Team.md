@@ -16,7 +16,7 @@ Note: for more indepth role descriptions see [Team Roles](https://github.com/sum
 
 # Team Values
 * __Common Goal__: Our team goal is to provide people with the best service for finding restaurants in China.
-* __Efficiancy__: We aim to work effectively together to make the most of the short time we have in order to produce the best work we are capable of.
+* __Efficiency__: We aim to work effectively together to make the most of the short time we have in order to produce the best work we are capable of.
 * __Collaboration__: Each team member has distinct strengths and we have assigned various roles to work effectively as a team.
 * __Communication__: We commit to communicating regularly to improve effeciancy and avoid mistakes and wasted time.
 
