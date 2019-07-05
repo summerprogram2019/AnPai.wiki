@@ -34,6 +34,12 @@
 ## Risk Matrix
 
 ## Mitigation Plan
+|   Risk  |                                                                                 Outcome                                                                                |                                                                                                      Mitigation Plan                                                                                                     |
+|:-------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Risk 1  | __Requirements not leading to the product the customer has in mind__: <br/> 1. Users are not satisfied with the product<br/> 2. User experience is not good            | Monitoring:<br/> 1. Track market demand in time<br/> 2. Follow up data analysis<br/> 3. Do market research in time<br/>  Risk reduction:<br/> Increase the participation of users and keep abreast of their latest needs |
+| Risk 8  | __Some design is difficult to achieve__: 1. Everyone has different uneven technical levels 2. Study area is limited, self technical level is limited                   | Monitoring: 1. Ask the teacher when we meet some technical problem 2. Increase technical learning 3. Strengthen our skill level  Risk reduction: Strengthen our technical level and skill in our study life              |
+| Risk 18 | __Lack of clear management mode, management mechanism__: 1. Lack of clear management and operation mechanism 2. Management models don't keep up with the latest trends | Monitoring: 1. Track the latest management and operation model 2. Solve team management problems in time  Risk reduction: Track the manage system in time                                                                |
+| Risk 20 | __Lack of capital support__: 1. Insufficient working capital 2. Lack of capital company’s support                                                                      | Monitoring: 1. 2.    Risk reduction: 1.        [endif]Loans                                                                                                                                                              |
 
 ## Review Summary
 
