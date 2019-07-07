@@ -63,19 +63,22 @@
 
 # User Stories
 ## Student 1
-David is a 22-year-old international student studying in china. David was out one night sitting in a bar, he was trying to order but the language barrier was a problem. The waiter showed him the app AnPai for him to download. That made ordering and planning on where to go so much easier.
+David is a 22-year-old international student studying in china. David was out one night sitting in a bar, he was trying to order but the language barrier was a problem. The waiter showed him AnPai to download, to make ordering items off the chinese menu easier.
 
 ## Student 2
 Gabi is 21 year old university student on a short overseas visit. She wants to experience as much of China’s food culture as possible on a limited budget. She googled apps to help her find good value restaurants and within walking distance of my location.
 
-## Middle-Aged
-As a 45 year old high school teacher on vacation in China with my family, I want to find nice restaurants with great service and food. Speaking limited Chinese means its hard to avoid dishes that my family will not enjoy (e.g. too spicy, food allergies). A translated menu avoids a lot of the difficulties associated with ordering Chinese dishes.
+## Family
+Roger is a 45 year old high school teacher on vacation in China with his family. Roger wants to find nice restaurants with great service and food. Speaking limited Chinese means its hard to avoid dishes that the family will not enjoy (e.g. too spicy, food allergies). A translated menu avoids a lot of the difficulties associated with ordering Chinese dishes.
 
 ## Elderly
-As a 70 year old retiree on a short tour of China I want to find highly recommended restaurants located near my hotel, since catching taxis through Chinese cities can be difficult as a tourist.
+Jan is a 70 year old retiree on a short tour of China. She wants to find highly recommended restaurants located near her hotel, since catching taxis through Chinese cities can be difficult as a elderly tourist.
 
 ## Australian Immigrant
-As an Australian living in China I know the language and the food very well. I enjoy eating out occasionally and helping my English-speaking friends find food they will enjoy.
+Isacc is an Australian living in China. He speaks chinese fluently and knows the local food very well. Isacc enjoys submitting reviews and menu translations on AnPai to help English-speaking tourists find food they will enjoy.
+
+## Restaurant Waiter
+Wou Tau works as a waiter in a popular Chinese restaurant where tourists will often dine. The English-speaking tourists always have trouble with ordering because the menu is in Chinese. Wou Tau downloaded AnPai to show foreign customers an English translation of the menu.
 
 # Other/Non - Functional Requirements
 ## Environmental Requirements
