@@ -1,14 +1,14 @@
 # Iteration Goals
 **What** <br/>
-We want to develop an app that can review. This app will include features such as menu translations, a forum for food-related discussion and the ability to earn points (pie points) by giving valid reviews and menu translations <br/>
+We want to develop an app that can review. This app will include features such as menu translations, a forum for food-related discussion and the ability to earn points (pie points) by giving valid reviews and menu translations. <br/> <br/>
 **Who** <br/>
-Ahmed will focus on Marketing and User Interface, Aaron will focus on software development, Belinda will focus on the business aspect of the application as well as the scheduling, Frank will focus on the system architecture and the link between frontend and backend with main focus on the integration between Java and MySQL, Hannah will focus on populating the database and User interface sketches, and Gabe will focus on the database structure and GitHub as well as graphic design and logo design<br/>
+Ahmed will focus on Marketing and User Interface, Aaron will focus on software development, Belinda will focus on the business aspect of the application as well as the scheduling, Frank will focus on the system architecture and the link between frontend and backend with main focus on the integration between Java and MySQL, Hannah will focus on populating the database and User interface sketches, and Gabe will focus on the database structure and GitHub as well as graphic design and logo design. <br/> <br/>
 **Why** <br/>
-Better food experience for tourists in China. We want to help the user choose food that suits their taste. Our app allows the user to chose a restaurant based on reviews to ensure the quality of a product. The app will provide a forum section for the user to discover new food and resturants<br/>
+Better food experience for tourists in China. We want to help the user choose food that suits their taste. Our app allows the user to chose a restaurant based on reviews to ensure the quality of a product. The app will provide a forum section for the user to discover new food and resturants. <br/> <br/>
 **Where** <br/>
-Our main focus will be in Australia and China with menu translations in English <br/>
+Our main focus will be in Australia and China with menu translations in English. <br/> <br/>
 **When** <br/>
-The apps main purpose is to be used when the user is in search of high-quality food near their current location. The app will be most popular during breakfast, lunch, and dinner. <br/>
+The apps main purpose is to be used when the user is in search of high-quality food near their current location. The app will be most popular during breakfast, lunch, and dinner. <br/> <br/>
 **How** <br/>
 By having a database of restaurants and there locations and details. These locations will need reviews and translations. We will need to research the local food industries and applications that offer similar features.
 # Team Roles
