@@ -33,6 +33,7 @@ Each morning we will have a quick team meeting to update everyone on the group's
 | 03/07/19 | Aaron will look into the GPS. Gabe and Hannah are designing and populating the database on mySQL. Ahmed will design the logo and page layouts. Belinda is doing the business plan. Frank is looking into the system architecture.|
 | 04/07/19 | We have begun working on the documentation. Ahmed has designed various logos and colour schemes, which we will eventually decide with a vote which one we will use. Aaron has started the app design in android studio.|
 | 05/07/19 | Voted and finalised logo design. We have finished the mySQL and need to start looking at getting the database and the app to work together. Aaron has got the GPS set up and displaying the phone’s location on the map. Have got the welcome page working and the initial version of the app works on Aaron’s phone. Gabe and Hannah to begin putting stuff into the wiki that team members have been writing. Still need to finalise a slogan. Goals for early next week: gather menus for translation, write mock reviews for 10 restaurants which will appear as the top 10 restaurants in our area. |
-| 08/07/19 | <enter text here> |
-| 09/07/19 | <and here> |
-| 10/07/19 | <you get it> |
+| 08/07/19 | Hannah and Ahmed to work on sketches of each page (main pages first; login, home, restaurant pages). Aaron to start building the pages in Android studio, starting with the login page. Frank to help with connecting the database (backend) to the app (frontend). All team members to take pictures of 3 restaurant menus at lunch. After lunch Hannah will sit with Belinda and choose the top 10 to translate. Gabe and Belinda to finish the team section of the wiki. Ahmed to write more mock reviews and comments.|
+| 09/07/19 | <enter text here> |
+| 10/07/19 | <and here> |
+| 11/07/19 | <you get it> |
