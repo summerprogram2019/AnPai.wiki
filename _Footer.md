@@ -50,3 +50,37 @@ If you pay 14 yuan, you can choose a variety of dishes
   <li>黄焖鲜虾饭（Braised rice with fresh shrimp）   ¥16</li>
   <li>黄焖排骨饭（Braised dried potato powder）   ¥10</li>
   <li>黄焖豆腐饭（Braised tofu with rice）        ¥10</li>
+
+# 6.**兰州拉面（Lanzhou stretched noodles）**
+  <li>普通拉面（stretched noodles）   ¥13</li>
+  <li>红烧牛肉面（braised beef noodles）   ¥18</li>
+  <li>茄汁牛肉面（Beef noodles in tomato sauce）  ¥16</li>
+  <li>酸菜牛肉面（Beef noodles with sauerkraut）  ¥16</li>
+
+
+# 7.**鸡肉饭（Chicken rice）**
+  <li>经典鸡肉饭（Classic chicken rice）   ¥13</li>
+  <li>麻辣鸡肉饭（Spicy chicken rice）     ¥14</li>
+  <li>去骨鸡肉饭（Boneless chicken rice）  ¥14</li>
+  <li>卤肉饭（braised pork rice）     ¥14</li>
+
+
+# 8.**韩式简餐（South Korean dish）**
+拌饭（Rice）
+  <li>五花肉拌饭（Pork belly with rice）   ¥13</li>
+  <li>金枪鱼拌饭（Rice with tuna）     ¥15</li>
+  <li>石锅鸡肉拌饭（Chicken with rice in a stone pot）   ¥16</li>
+
+<br></br>
+汤（soup）
+  <li>排骨汤（pork chop soup）   ¥10</li>
+  <li>海鲜豆腐汤（Seafood Tofu Soup ）   ¥14</li>
+
+
+# 9.**快餐（Fast food）**
+  <li>招牌鸡肉饭（the signature chicken rice）    ¥14</li>
+  <li>香酥鸡腿饭（Crispy chicken leg rice）     ¥13</li>
+  <li>咖喱鸡肉饭（curry chicken rice）     ¥12</li>
+  <li>澳洲牛肉饭（Australian beef rice）   ¥18</li>
+
+# 10.**快餐（Fast food）**
