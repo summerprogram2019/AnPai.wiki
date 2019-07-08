@@ -1,49 +1,45 @@
 # Iteration Goals
 **What** <br/>
-We want to develop an app that can review and order food. This app will include features such as menu translations, delivery through third-party applications and the ability to earn points (pie points) by giving valid reviews and menu translations <br/>
+We want to develop an app that can review. This app will include features such as menu translations, a forum for food-related discussion and the ability to earn points (pie points) by giving valid reviews and menu translations <br/>
 **Who** <br/>
-Ahmed will focus on Marketing, Aaron will focus on software development, Belinda will focus on the business aspect of the application, Frank will focus on the system architecture and the link between frontend and backend, Hannah will focus on populating the database and UI sketches, and Gabe will focus on the database structure and GitHub <br/>
+Ahmed will focus on Marketing and User Interface, Aaron will focus on software development, Belinda will focus on the business aspect of the application as well as the scheduling, Frank will focus on the system architecture and the link between frontend and backend with main focus on the integration between Java and MySQL, Hannah will focus on populating the database and User interface sketches, and Gabe will focus on the database structure and GitHub as well as graphic design and logo design<br/>
 **Why** <br/>
-Better food experience for tourists in China. We want to make ordering simple and easy to use. Our app allows the user to chose a restaurant based on reviews to ensure the quality of a product. <br/>
+Better food experience for tourists in China. We want to help the user choose food that suits their taste. Our app allows the user to chose a restaurant based on reviews to ensure the quality of a product. The app will provide a forum section for the user to discover new food and resturants<br/>
 **Where** <br/>
-Our main focus will be in Australia and China with menu translations in the following five languages: English, Spanish, Arabic, French, Italian <br/>
+Our main focus will be in Australia and China with menu translations in English <br/>
 **When** <br/>
 The apps main purpose is to be used when the user is in search of high-quality food near their current location. The app will be most popular during breakfast, lunch, and dinner. <br/>
 **How** <br/>
 By having a database of restaurants and there locations and details. These locations will need reviews and translations. We will need to research the local food industries and applications that offer similar features.
 # Team Roles
-- **Gabriel** - CEO + app development + graphic designer
-- **Hannah** - CFO + Developer
-- **Belinda** - Business manager + marketing
-- **Ahmed** - CMO + marketing director + app development
-- **Aaron** - Lead web designer
-- **Frank** - Lead App designer + Data analysis
+- __Gabe__: Team Manager
+- __Frank__: System Architect
+- __Hannah__: Quality Control and Testing
+- __Belinda__: Business Manager
+- __Aaron__: Programmer
+- __Ahmed__: Marketing Manager
 # Task Management
-- menu translations
-- the ability to press a button and it will say the item on the menu in the local language
-- top ten list by location / category / cuisine
-- will allow the user to know if the place allows cash/card/ Alipay
-- 24/7 customer service (maybe on demand translators over the phone)
-- premium subscriptions will allow you to call a translator to help you when you are ordering
-- allow you to make reservations
-- link your Australian and other overseas banks so that you can use we chat pay or Alipay
-- will allow the user to chose whether or not they want the food to be delivered (maybe link to uber eats or other local food delivery services)
-- menu with prices in local currency and conversion to local currency based on whatever the rate is at that time
-- An Pai official or crowdsourced
-- include the top languages (Chinese English Arabic French Italian Spanish) (stick to the big 5)
-- demographic (Australia and China to start off with)
-- drinks as well
-- connect to social media (WeChat and Facebook)
-- target audience: travelers and tourist
+- have app structure completed
+- finish logo design and slogan
+- complete database structure and population
+- Main focus is on the translation and reviews
+- We want to demonstrate restaurants with official menu translations and reviews with example data and mock reviews. Also, show the top 10 recommendations with location services and information
+- fix issues with downloading android studio
+- fix issues with downloading XD
+- fix issue with figuring out the best way to do menu translations. Thinking of taking high-quality photos of menus from known restaurants and using google translate and cross-referencing that with a Chinese student to decrease the possibility of mistranslation
+- fix getting everyone on the same page and making sure everyone has a unified understanding of the application and its intent
 # Documentation
 - Software Requirement Specification
-- Team
-- Team Roles
+- Software Design Specification
+- Iteration 1
+- Iteration 2
 # Meeting Summaries
 | Date     | Discussion   |
 |----------|--------------|
-| 27/06/19 | Our team decided on the industry we will focus on. We have a passion for food and travel so we have decided to combine the two and design an app that will help tourists visiting China to find food.|
-| 28/06/19 | During our final meeting of week 1 our team settled on our app idea. We decided our app will be a restaurant-finding app, which focuses on;<br/>  a) finding restaurants close to the user’s current location<br/>  b) providing a forum platform for crowdsourced restaurant reviews and ratings<br/>  c) Providing menu translations (Chinese to English for Australian tourists).|
+| 01/07/19 | During our first meeting of week 2 we established what main pages our app needs. Fundamental pages will be the login/signup page, home page, and restaurant page. We also established team roles.|
+| 03/07/19 | Aaron will look into the GPS. Gabe and Hannah are designing and populating the database on MySQL. Ahmed will design the logo and page layouts. Belinda is doing the business plan. Frank is looking into the system architecture.|
+| 04/07/19 | We have begun working on the documentation. Ahmed has designed various logos and color schemes, which we will eventually decide with a vote which one we will use. Aaron has started the app design in android studio.|
+| 05/07/19 | Voted and finalized a logo design. We have finished the mySQL and need to start looking at getting the database and the app to work together. Aaron has got the GPS set up and display the phone’s location on the map. Have got the welcome page working and the initial version of the app works on Aaron’s phone. Gabe and Hannah to begin putting stuff into the wiki that team members have been writing. Still, need to finalize a slogan. Goals for early next week: gather menus for translation, write mock reviews for 10 restaurants which will appear as the top 10 restaurants in our area. |
 
 # Retrospective
 **Process** <br/>
@@ -70,7 +66,9 @@ By having a database of restaurants and there locations and details. These locat
 - Discussion inside and outside of class
 
 # Next Iteration Planning
-- Confirm the application industry
+- Confirm the location of the app to be used
 - Confirm the features included in the application
 - List simple functions and try and implement them
-- Begin on the UI design
+- Agree on a logo design and slogan
+- Decide on whether the forum section is feasible
+- Vote on the design of the User interface
