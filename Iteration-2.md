@@ -43,7 +43,6 @@ By having a database of restaurants and there locations and details. These locat
 
 # Retrospective
 **Process** <br/>
-- Introducing the group members, our skills and abilities, and our experiences.
 - Mind mapping
 - Innovation brainstorming  
 
