@@ -1,6 +1,6 @@
 # Iteration Goals
 **What** <br/>
-We want to develop an app that can review. This app will include features such as menu translations, a forum for food-related discussion and the ability to earn points (pie points) by giving valid reviews and menu translations. <br/> <br/>
+We want to develop an app for english speaking tourists that can review restaurants. This app will include features such as menu translations, a forum for food-related discussion and the ability to earn points (pie points) by giving valid reviews and menu translations. <br/> <br/>
 **Who** <br/>
 Ahmed will focus on Marketing and User Interface, Aaron will focus on software development, Belinda will focus on the business aspect of the application as well as the scheduling, Frank will focus on the system architecture and the link between frontend and backend with main focus on the integration between Java and MySQL, Hannah will focus on populating the database and User interface sketches, and Gabe will focus on the database structure and GitHub as well as graphic design and logo design. <br/> <br/>
 **Why** <br/>
@@ -10,7 +10,7 @@ Our main focus will be in Australia and China with menu translations in English.
 **When** <br/>
 The apps main purpose is to be used when the user is in search of high-quality food near their current location. The app will be most popular during breakfast, lunch, and dinner. <br/> <br/>
 **How** <br/>
-By having a database of restaurants and there locations and details. These locations will need reviews and translations. We will need to research the local food industries and applications that offer similar features.
+By having a database of restaurants and their locations and details. These locations will need reviews and translations. We will need to research the local food industries and applications that offer similar features.
 # Team Roles
 - __Gabe__: Team Manager
 - __Frank__: System Architect
@@ -19,15 +19,15 @@ By having a database of restaurants and there locations and details. These locat
 - __Aaron__: Programmer
 - __Ahmed__: Marketing Manager
 # Task Management
-- have app structure completed
-- finish logo design and slogan
-- complete database structure and population
+- Have app structure completed
+- Finish logo design and slogan
+- Complete database structure and population
 - Main focus is on the translation and reviews
 - We want to demonstrate restaurants with official menu translations and reviews with example data and mock reviews. Also, show the top 10 recommendations with location services and information
-- fix issues with downloading android studio
-- fix issues with downloading XD
-- fix issue with figuring out the best way to do menu translations. Thinking of taking high-quality photos of menus from known restaurants and using google translate and cross-referencing that with a Chinese student to decrease the possibility of mistranslation
-- fix getting everyone on the same page and making sure everyone has a unified understanding of the application and its intent
+- Fix issues with downloading android studio
+- Fix issues with downloading XD
+- Fix issue with figuring out the best way to do menu translations. Thinking of taking high-quality photos of menus from known restaurants and using google translate and cross-referencing that with a Chinese student to decrease the possibility of mistranslation
+- Fix getting everyone on the same page and making sure everyone has a unified understanding of the application and its intent to avoid confusion amongst our group.
 # Documentation
 - Software Requirement Specification
 - Software Design Specification
@@ -58,8 +58,9 @@ By having a database of restaurants and there locations and details. These locat
 - Whiteboard
 - Markers
 - Mindmaps <br/>
+
 # Process, Methods, and Tools
-- Dail Meetings
+- Daily Meetings
 - Meeting notes and collaboration
 - Constant use of GitHub
 - Discussion inside and outside of class
