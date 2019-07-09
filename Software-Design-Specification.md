@@ -19,6 +19,10 @@ Behavioural UML diagrams is a static structure diagram. A composite diagram in t
 
 Database Modelling in UML contains the following; model classes, identify persistent objects. Assume each persistent class maps to one relational table. Select an inheritance strategy or each class add a unique object identifier. Map attributes to columns. Map associations to foreign keys. Map Aggregation and Composition. Define relationship roles. 
 
+this is a draft:UML, not a complete one. 
+![](file:///Users/frankmudole/Desktop/draftUML.png)
+
+
 
 
 
