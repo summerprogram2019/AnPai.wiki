@@ -77,10 +77,35 @@ If you pay 14 yuan, you can choose a variety of dishes
   <li>海鲜豆腐汤（Seafood Tofu Soup ）   ¥14</li>
 
 
-# 9.**快餐（Fast food）**
-  <li>招牌鸡肉饭（the signature chicken rice）    ¥14</li>
-  <li>香酥鸡腿饭（Crispy chicken leg rice）     ¥13</li>
-  <li>咖喱鸡肉饭（curry chicken rice）     ¥12</li>
-  <li>澳洲牛肉饭（Australian beef rice）   ¥18</li>
+# 9.**鲜芋仙（Meet Fresh ）**
+清爽凉品（Cool and refreshing ice product）
+  <li>芋头牛奶冰（Taro milk ice）    ¥20</li>
+  <li>红豆牛奶冰（Red bean with milk ice）     ¥20</li>
+  <li>柠檬雪冰（Lemon ice dessert）     ¥12</li>
+<br></br>
 
-# 10.**快餐（Fast food）**
+豆花系列（Tofu pudding）
+  <li>芋头豆花(taro tofu pudding)
+  <li>红豆豆花（red bean tofu pudding）
+
+<br></br>
+
+# 10.**北李妈妈菜（BeiLi Mom Speciality Restaurant ）**2                                                                                                                                                                                                                                 
+ 精品熟菜（The fine cooked food）
+  <li>锅包肉（double cooked pork slices）   ¥39</li>
+  <li>酸菜鱼（boiled Fish with Pickled Cabbage and Chili）   ¥68</li>
+  <li>土豆烧牛肉（goulash）    ¥32</li>
+  <li>辣炒蚬子（spicy Fried clams）    ¥29</li>
+  <li>黄金玉米烙（golden corn burger）   ¥26</li>
+  <li>东北熏骨（Smoked pork ribs）    ¥52</li>
+<br></br>
+
+ 汤品（Soups & Broths）
+  <li>招牌手打鱼丸汤（The signature hand-made fish ball soup）   ¥49</li>
+  <li>疙瘩汤（Dough Drop and Assorted Vegetable Soup）   ¥22</li>
+  <li>西红柿牛腩汤（Tomato brisket soup）   ¥48</li>
+<br></br>
+
+ 凉菜（cold dish）
+  <li>东北大拉皮（Northeast big pull skin）   ¥32</li>
+  <li>蓝莓山药泥（Blueberry yam puree）    ¥26</li>
