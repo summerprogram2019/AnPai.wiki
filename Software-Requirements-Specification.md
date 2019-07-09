@@ -1,4 +1,6 @@
 # Risk Status
+See the [risk matrix](https://github.com/summerprogram2019/AnPai/wiki/Team-Roles "Title") for clarification on the risk ratings.
+
 ## Risk Table
 | Ref     | Risk            | Probability | Severity | Rating |
 |---------|-----------------|-------------|----------|--------|
