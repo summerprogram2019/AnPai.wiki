@@ -51,7 +51,13 @@ An Pai Technology is a company passionate about discovering new food and travel.
 ## Scope
 
 ## Glossary
-
+| Term                | Definition                                                                                        |
+|---------------------|---------------------------------------------------------------------------------------------------|
+|  安排 An Pai        | The name of this software product                                                                 |
+| Restaurant reserver | Someone use AnPai apps to book restaurants                                                        |
+| Restaurant business | A restaurant platform is provided on the An Pai APP for users to choose their favorite restaurant |
+| Special consumers   | Consumers who like to explore and pursue high-quality food                                        |
+| Recommended list    | Provide the service of recommending excellent restaurants in the area                             |
 ## Overview
 "An Pai" APP provides consumers with a variety of services including online restaurant reservation, restaurant selection and recommendation of the best restaurants. The user of the APP creates an account to become a food-loving consumer. The platform will recommend the best restaurants for consumers according to their preferences and food categories. GPS positioning can let consumers clearly understand the location of the restaurant, convenient for consumers to find the restaurant.
 “An Pai” APP not only provides users with information services such as merchant information, consumption review and consumption discount but also improves transaction services such as restaurant reservation.
