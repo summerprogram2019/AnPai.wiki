@@ -69,7 +69,7 @@ By having a database of restaurants and their locations and details. These locat
 - Mindmaps <br/>
 
 # Process, Methods, and Tools
-- Dail Meetings
+- Daily Meetings
 - Meeting notes and collaboration
 - Constant use of GitHub
 - Discussion inside and outside of class
