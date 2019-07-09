@@ -41,9 +41,11 @@
 | Risk 18 | __Lack of clear management mode, management mechanism__:<br/> 1. Lack of clear management and operation mechanism<br/> 2. Management models don't keep up with the latest trends | __Monitoring__:<br/> 1. Track the latest management and operation model<br/> 2. Solve team management problems in time<br/> <br/> __Risk reduction__:<br/> Track the manage system in time                                                        |
 | Risk 20 | __Lack of capital support__:<br/> 1. Insufficient working capital<br/> 2. Lack of capital company’s support                                                                      | __Monitoring__:<br/> 1. <br/> 2. <br/> <br/> __Risk reduction__:<br/> 1.                                                                                                                                                                          |
 
-## Review Summary
-
+# Review Summary
+TODO
 # Introduction
+## Brief
+An Pai Technology is a company passionate about discovering new food and travel. An Pai is set on providing a service for tourists to allow them to travel to China and try new high-quality food using their mobile phones. An Pai provides a simple user interface that allows the user to select the best restaurants in their local area. An Pai is an app that will relive the stress of having to find food in a foreign country, with its translated menus and a large database of reviews, the user will never have to worry about what to eat.
 ## Goal
 
 ## Scope
