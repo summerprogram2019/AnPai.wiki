@@ -85,12 +85,12 @@ If you pay 14 yuan, you can choose a variety of dishes
 <br></br>
 
 豆花系列（Tofu pudding）
-  <li>芋头豆花(taro tofu pudding)
-  <li>红豆豆花（red bean tofu pudding）
+  <li>芋头豆花(taro tofu pudding)   ¥16</li>
+  <li>红豆豆花（red bean tofu pudding）   ¥15</li>
 
 <br></br>
 
-# 10.**北李妈妈菜（BeiLi Mom Speciality Restaurant ）**2                                                                                                                                                                                                                                 
+# 10.**北李妈妈菜（BeiLi Mom Speciality Restaurant ）**                                                                                                                                                                                                                           
  精品熟菜（The fine cooked food）
   <li>锅包肉（double cooked pork slices）   ¥39</li>
   <li>酸菜鱼（boiled Fish with Pickled Cabbage and Chili）   ¥68</li>
