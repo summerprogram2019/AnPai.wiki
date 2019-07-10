@@ -25,6 +25,11 @@ this is a draft:UML, not a complete one.
 
 ## Deployment Diagram
 
+A deployment diagram is a diagram that shows the configuration of run-time processing nodes and the components (hardware, software & middleware on hardware) that live on them that is used to model the static deployment view of a system (topology of the hardware).
+
+In this section, the deployment diagram will be constructed for the overall system. Providing a systematic diagram of the overall system.
+
+
 ## Class/Site Diagram
 
 ## Behaviours: Sequence Diagram
