@@ -1,15 +1,15 @@
 # Iteration Goals
-**What** <br/>
+**WHAT** <br/>
 We want to develop an app that can review and order food. This app will include features such as menu translations, delivery through third-party applications and the ability to earn points (pie points) by giving valid reviews and menu translations. <br/> <br/>
-**Who** <br/>
-Ahmed will focus on Marketing, Aaron will focus on software development, Belinda will focus on the business aspect of the application, Frank will focus on the system architecture and the link between frontend and backend, Hannah will focus on populating the database and UI sketches, and Gabe will focus on the database structure and GitHub. <br/>  <br/>
-**Why** <br/>
+**WHO** <br/>
+The application will focus on international tourists coming to China. These tourists are unable to speak Chinese and require the application to help them find nearby restaurants will simple translations and comprehensive reviews. <br/>  <br/>
+**WHY** <br/>
 We want to help provide a better food experience for tourists in China. We aim to make ordering food simple with an easy to use app. Our app allows the user to choose a restaurant based on its distance and its reviews to ensure the quality of a product. <br/> <br/>
-**Where** <br/>
+**WHERE** <br/>
 Our main focus will be in Australia and China with menu translations in the following five languages: English, Spanish, Arabic, French, Italian <br/> <br/>
-**When** <br/>
+**WHEN** <br/>
 The apps main purpose is to be used when the user is in search of high-quality food near their current location. The app will be most popular during breakfast, lunch, and dinner. <br/> <br/>
-**How** <br/>
+**HOW** <br/>
 By having a database of restaurants and their locations and details. These locations will need reviews and translations. We will need to research the local food industries and applications that offer similar features.
 
 # Team Roles
