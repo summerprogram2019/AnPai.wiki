@@ -161,7 +161,7 @@ __WEEK 3__
 
 This week we worked hard to cut down on our ideas and focus on what we could achieve. We concentrated on the functionality and our presentation rather than the wiki, since this was more pressing. As a group we’ve also tried to improve our productivity and communication. We’ve been having meetings every morning, where we catch up on everyone’s progress and then delegate new tasks. Last week we had issues where at times people would run out of work to do, but we’ve found this week that the meetings have improved productivity and if someone runs out of work they are able to check the meeting notes on GitHub to find new tasks. We’ve also been communicating more through WeChat to organise things outside of class so we can be productive in the time we have together each morning.
 
-__Reflection__
+__Reflection__ <br/>
 GOOD
 - Communication (WeChat), Morning meetings, task delegation (meeting notes and tasks on github), management (Gabe stayed on top of everything and we all just went to him for guidance on the next task.
 
