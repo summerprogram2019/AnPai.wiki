@@ -12,7 +12,7 @@ An Pai is an application that makes it easier for people to chose suitable resta
 
 ## The Process
 
-The process first started by discussing what industry was to be chosen. It was discussed that we would chose the food industry. Even though the food industry in China is massive and extremely competitive, China lacks any support for tourists looking for food. Our application was built on the belief that tourists coming to China should not have to worry about where they are going to eat or have to stress about translating menus. An Pai has many reviews and many restaurants with translated menus all you have to do is open the app, it knows your location and all you need to do is select a restaurant you desire
+The process first started by discussing what industry was to be chosen. It was discussed that we would choose the food industry. Even though the food industry in China is massive and extremely competitive, we found that China lacks support for tourists looking for food. Our application was built on the belief that tourists coming to China should not have to worry about where they are going to eat or have to stress about translating menus. An Pai has many reviews and many restaurants with translated menus, the user simply opens the app, it knows your location and all you need to do is select the restaurant you desire.
 
 ## The Management
 
@@ -140,11 +140,11 @@ In our first week we focused on establishing roles, finding the industry we want
 
 __WEEK 2__
 
-Last week we began building our app. Aaron started in Android studio, Gabe designed the database in mySQL, Frank looked at connecting the app and the database, Ahmed and Hannah looked at the logo and UI design and Belinda started on the documentation. Aaron got the GPS features working. But we quickly realised there was going to be issues connecting the database and the app. We also soon realised that a lot of our ideas for our app were not going to be achievable in the timeframe given. Reflecting on last week we could also say that we weren’t as productive as we could have been. We found working in the main room difficult due to the noise, and we also making good use of our morning meetings.
+Last week we began building our app. Aaron started in Android studio, Gabe designed the database in mySQL, Frank looked at connecting the app and the database, Ahmed and Hannah looked at the logo and UI design and Belinda started on the documentation. Aaron got the GPS features working. But we quickly realised there was going to be issues connecting the database and the app. We also soon realised that a lot of our ideas for our app were not going to be achievable in the timeframe given. Reflecting on last week we could also say that we weren’t as productive as we could have been. We found working in the main room difficult due to the noise, and we also weren't making good use of our morning meetings.
 
 __WEEK 3__
 
-This week we worked hard to cut down on our ideas and focus on what we could achieve. We concentrated on the functionality and our presentation rather than the wiki, since this was more pressing. As a group we’ve also tried to improve our productivity and communication. We’ve been having meetings every morning, where we catch up on everyone’s progress and then delegate new tasks. Last week we had issues where at times people would run out work to do, but we’ve found this week that the meetings have improved productivity and if someone runs out of work they can just check the meeting notes on GitHub to find new tasks. We’ve also been communicating more through WeChat to organise things outside of class so we can be productive in the time we have together each morning. 
+This week we worked hard to cut down on our ideas and focus on what we could achieve. We concentrated on the functionality and our presentation rather than the wiki, since this was more pressing. As a group we’ve also tried to improve our productivity and communication. We’ve been having meetings every morning, where we catch up on everyone’s progress and then delegate new tasks. Last week we had issues where at times people would run out of work to do, but we’ve found this week that the meetings have improved productivity and if someone runs out of work they are able to check the meeting notes on GitHub to find new tasks. We’ve also been communicating more through WeChat to organise things outside of class so we can be productive in the time we have together each morning.
 
 ## Notes
 
