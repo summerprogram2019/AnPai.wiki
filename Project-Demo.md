@@ -50,13 +50,6 @@ __Scoping__
 -	Our strength in our team
 -	Whether building an app for the demo was a good idea or whether we could have done a web base application and then transfer that into an android or iOS application for the future.
  
-__Non-Technical Issues__
-
--	Language barriers – not having everyone have an equal understanding of tasks or having the skill to communicate technical problems to management. 
--	Time management – however this was compensated as we adapted an agile framework in both task and our software implementation. 
--	Not having everyone on the same page – however this was mitigated using daily meetings.
-
-
 ## Iteration 1 Goals
 
  **WHAT** 
@@ -167,6 +160,17 @@ Last week we began building our app. Aaron started in Android studio, Gabe desig
 __WEEK 3__
 
 This week we worked hard to cut down on our ideas and focus on what we could achieve. We concentrated on the functionality and our presentation rather than the wiki, since this was more pressing. As a group we’ve also tried to improve our productivity and communication. We’ve been having meetings every morning, where we catch up on everyone’s progress and then delegate new tasks. Last week we had issues where at times people would run out of work to do, but we’ve found this week that the meetings have improved productivity and if someone runs out of work they are able to check the meeting notes on GitHub to find new tasks. We’ve also been communicating more through WeChat to organise things outside of class so we can be productive in the time we have together each morning.
+
+__Reflection__
+GOOD
+- Communication (WeChat), Morning meetings, task delegation (meeting notes and tasks on github), management (Gabe stayed on top of everything and we all just went to him for guidance on the next task.
+
+BAD
+- We had some technical issues which we spoke about earlier (i.e. only having 1 laptop with android studio)
+- Some non-technical problems; 
+- Time management (2 weeks flew by)
+- Language Barriers (especially for technical terms) which led to....
+- Not on the same page (to start we all had slightly different ideas on we wanted our app to achieve and this led to some confusion over what we were doing)
 
 ## Notes
 
