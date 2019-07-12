@@ -163,7 +163,11 @@ This week we worked hard to cut down on our ideas and focus on what we could ach
 
 __Reflection__ <br/>
 GOOD
-- Communication (WeChat), Morning meetings, task delegation (meeting notes and tasks on github), management (Gabe stayed on top of everything and we all just went to him for guidance on the next task.
+- Roles
+- Communication (WeChat)
+- Morning meetings
+- Task delegation (meeting notes and tasks on github)
+- Management (Gabe stayed on top of everything and we all just went to him for guidance on the next task).
 
 BAD
 - We had some technical issues which we spoke about earlier (i.e. only having 1 laptop with android studio)
