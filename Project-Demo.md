@@ -30,21 +30,28 @@ Every morning we would have a meeting and discuss the goals and tasks for the da
 __Technical (Software) Issues__
 
 __Frontend:__
+
 -Software technical experience – there was only one person that had use android studio which was our lead frontend programmer. 
 -	Software download and internet problem.
 -	Two functional computers that only had two manpower, hence not many people were not able to help-out in technical point of view.
+
 __Backend:__
+
 -	Software integration. 
 -	Backend setting up and understanding the core functionality in backend structure. 
 -	Data structure – however the design data was received (not data scraping).
 -	No data scrapping.
 -	Data was hard coded, hence efficient optimization was not fully implemented.
+
 __Scoping__ 
+
 – we did not do a detail scope of application demo requirement, such as;
 -	What software to use.
 -	Our strength in our team
--	Whether building an app for the demo was a good idea or whether we could have done a web base application and then transfer that into an android or iOS application for the future. 
+-	Whether building an app for the demo was a good idea or whether we could have done a web base application and then transfer that into an android or iOS application for the future.
+ 
 __Non-Technical Issues__
+
 -	Language barriers – not having everyone have an equal understanding of tasks or having the skill to communicate technical problems to management. 
 -	Time management – however this was compensated as we adapted an agile framework in both task and our software implementation. 
 -	Not having everyone on the same page – however this was mitigated using daily meetings.
