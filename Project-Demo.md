@@ -2,11 +2,11 @@
 
 ## Introduction and Overview
 
-###Brief
+__Brief__
 
 An Pai Technology is a company passionate about discovering new food and travel. An Pai is set on providing a service for tourists to allow them to travel to China and try new high-quality food using their mobile phones. An Pai provides a simple user interface that allows the user to select the best restaurants in their local area. An Pai is an app that will relive the stress of having to find food in a foreign country, with its translated menus and a large database of reviews, the user will never have to worry about what to eat again.
 
-### Goals
+__Goals__
 
 An Pai is an application that makes it easier for people to chose suitable restaurants that suits their tastes and interests. With its helpful reviews and recommendations the user can achieve an optimal dining experience in a foreign country. An Pai is dedicated to the communication and aggregation of the urban dining and takeaway experience. In the App there will be a large database of Restaurants that have crowd sourced reviews, ratings, and menu translations. These pages are created by the public for the public. Every user is free to review the business whether good or bad. The app gives you the ability to share your meal experience with everyone. An Pai, through the internet and GPS tracking, will allow the user to decide on a restaurant that is the most convenient. The app provides interaction between the businesses and the users. This will open a door way to coupons and discounts not only in the food industry but any industry that is willing to advertise on the application. 
 
@@ -27,11 +27,11 @@ Every morning we would have a meeting and discuss the goals and tasks for the da
 
 ## Solving Issues
 
-###Technical (Software) Issues
+__Technical (Software) Issues__
 
 As Aaron was the lead software engineer and the main programmer he was the only one that would have software issues. All of the 
 
-###Non-Technical Issues
+__Non-Technical Issues__
 
 Most of the tasks in the team required two people to be working on it at a given time so there were very few issues. If there was an issue the person would ask whoever was in charge of that field or just ask the group. There was
 
@@ -57,7 +57,7 @@ By having a database of restaurants and their locations and details. These locat
 
 ## Iteration 2 Goals 
 
-###Changes from Iteration 1
+__Changes from Iteration 1__
 
  **WHAT** 
 Scrapped the food delivery as it was not in the scope of what our company was aiming to achieve.
@@ -79,7 +79,7 @@ By having a database of restaurants and their locations and details. These locat
 
 ## Iteration 3 Goals
 
-### Changes from Iteration 2
+__Changes from Iteration 2__
 
  **WHAT** 
 Scrapped the pie points because we can no way of monitoring the users points and making sure there was no foul play
@@ -92,13 +92,13 @@ Main focus will just be in China
 
 ## Application Features
 
-###Current
+__Current__
 
 - Current GPS location tracking and Maps
 - Camera use for the forum
 - Login or register account
 
-### Planned
+__Planned__
 
 - add reviews to the restaurants
 - add photos of the restaurants
@@ -134,15 +134,15 @@ compile every ones ideas on what we have planned for the future
 
 ## Reflections
 
-###WEEK 1
+__WEEK 1__
 
 In our first week we focused on establishing roles, finding the industry we wanted to focus on and brainstorming ideas for innovation in our field. We looked at each team member’s skills and experience, to find roles that would best suit everyone. We quickly established that we all shared a passion for food, so we decided our app would focus on the food industry. To bring innovation in this area though, we knew would be a challenge since there already exists so many apps and websites dedicated to finding, ordering and reviewing meals. So, to bring something unique to our app we decided to focus on helping Australian tourists travelling to China to find restaurants easily. We wanted to provide translated menus, links to food ordering services, a restaurant reservation service and heaps of other features too.
 
-###WEEK 2
+__WEEK 2__
 
 Last week we began building our app. Aaron started in Android studio, Gabe designed the database in mySQL, Frank looked at connecting the app and the database, Ahmed and Hannah looked at the logo and UI design and Belinda started on the documentation. Aaron got the GPS features working. But we quickly realised there was going to be issues connecting the database and the app. We also soon realised that a lot of our ideas for our app were not going to be achievable in the timeframe given. Reflecting on last week we could also say that we weren’t as productive as we could have been. We found working in the main room difficult due to the noise, and we also making good use of our morning meetings.
 
-###WEEK 3
+__WEEK 3__
 
 This week we worked hard to cut down on our ideas and focus on what we could achieve. We concentrated on the functionality and our presentation rather than the wiki, since this was more pressing. As a group we’ve also tried to improve our productivity and communication. We’ve been having meetings every morning, where we catch up on everyone’s progress and then delegate new tasks. Last week we had issues where at times people would run out work to do, but we’ve found this week that the meetings have improved productivity and if someone runs out of work they can just check the meeting notes on GitHub to find new tasks. We’ve also been communicating more through WeChat to organise things outside of class so we can be productive in the time we have together each morning. 
 
