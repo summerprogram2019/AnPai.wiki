@@ -108,6 +108,13 @@ Wou Tau works as a waiter in a popular Chinese restaurant where tourists will of
 
 # Other/Non - Functional Requirements
 ## Environmental Requirements
+| Tool | Description | Used For |
+|-------------------|------------------------------------------------------|----------------------------------|
+| Android Studio | Development environment for Android operating system | App creation |
+| mySQL/PHP myAdmin | Database query language | Developing user database |
+| GitHub | Web-based Git version control hosting service | Saving and backing up code |
+| Gimp | Graphic design software | Logo, banner and app page design |
+| Google Chrome | Web browser | Research |
 
 ## Hardware Requirements
 
