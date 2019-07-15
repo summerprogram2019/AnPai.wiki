@@ -108,6 +108,7 @@ Wou Tau works as a waiter in a popular Chinese restaurant where tourists will of
 
 # Other/Non - Functional Requirements
 ## Environmental Requirements
+Environments used in the app development.
 
 | Tool | Description | Used For |
 |-------------------|------------------------------------------------------|----------------------------------|
@@ -118,6 +119,7 @@ Wou Tau works as a waiter in a popular Chinese restaurant where tourists will of
 | Google Chrome | Web browser | Research |
 
 ## Hardware Requirements
+Hardware required for the development of the app.
 
 | Tool | Description | Used For |
 |---------------------|--------------------|-----------------------------------|
@@ -130,7 +132,7 @@ The development of the app required thorough knowlege of the following languages
 * SQL
 * PHP
 
-The end user requires basic skills and experience in using and downloading smart phone applications.
+The end user requires an android smartphone as well as basic skills and experience in using and downloading smart phone applications.
 
 # User Interface Prototype
 
