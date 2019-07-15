@@ -44,7 +44,8 @@ See the [risk matrix](https://github.com/summerprogram2019/AnPai/wiki/Software-R
 | Risk 20 | __Lack of capital support__:<br/> 1. Insufficient working capital<br/> 2. Lack of capital company’s support                                                                      | __Monitoring__:<br/> 1. <br/> 2. <br/> <br/> __Risk reduction__:<br/> 1.                                                                                                                                                                          |
 
 # Review Summary
-TODO
+See the [SRS Review Summary](https://github.com/summerprogram2019/AnPai/wiki/Software-Requirements-Specification#risk-matrix "Title") page.
+
 # Introduction
 ## Brief
 An Pai Technology is a company passionate about discovering new food and travel. An Pai is set on providing a service for tourists to allow them to travel to China and try new high-quality food using their mobile phones. An Pai provides a simple user interface that allows the user to select the best restaurants in their local area. An Pai is an app that will relive the stress of having to find food in a foreign country, with its translated menus and a large database of reviews, the user will never have to worry about what to eat.
