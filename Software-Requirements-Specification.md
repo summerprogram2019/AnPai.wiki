@@ -108,7 +108,7 @@ Wou Tau works as a waiter in a popular Chinese restaurant where tourists will of
 
 # Other/Non - Functional Requirements
 ## Environmental Requirements
-Environments used in developing the app
+
 | Tool | Description | Used For |
 |-------------------|------------------------------------------------------|----------------------------------|
 | Android Studio | Development environment for Android operating system | App creation |
@@ -118,7 +118,7 @@ Environments used in developing the app
 | Google Chrome | Web browser | Research |
 
 ## Hardware Requirements
-Hardware used in developing the app
+
 | Tool | Description | Used For |
 |---------------------|--------------------|-----------------------------------|
 | Laptops | Portable PC device | Writing software, testing the app |
