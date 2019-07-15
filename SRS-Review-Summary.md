@@ -7,4 +7,4 @@
 | 3 | Noisy room |
 | 4 | Unable to download android studio |
 | 5 | Team members being sick |
-| 6 |  |
+| 6 | Conflicting/confusing ideas for what our app should be/do |
