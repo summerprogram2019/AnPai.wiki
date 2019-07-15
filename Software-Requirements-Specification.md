@@ -125,6 +125,12 @@ Wou Tau works as a waiter in a popular Chinese restaurant where tourists will of
 | Android Smart Phone | Phone | Testing the app on mobile devices |
 
 ## Additional Requirements
+The development of the app required thorough knowlege of the following languages:
+* Java
+* SQL
+* PHP
+
+The end user requires basic skills and experience in using and downloading smart phone applications.
 
 # User Interface Prototype
 
