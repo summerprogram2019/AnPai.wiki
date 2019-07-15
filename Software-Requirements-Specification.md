@@ -44,7 +44,7 @@ See the [risk matrix](https://github.com/summerprogram2019/AnPai/wiki/Software-R
 | Risk 20 | __Lack of capital support__:<br/> 1. Insufficient working capital<br/> 2. Lack of capital company’s support                                                                      | __Monitoring__:<br/> 1. <br/> 2. <br/> <br/> __Risk reduction__:<br/> 1.                                                                                                                                                                          |
 
 # Review Summary
-See the [SRS Review Summary](https://github.com/summerprogram2019/AnPai/wiki/Software-Requirements-Specification#risk-matrix "Title") page.
+See the [SRS Review Summary](https://github.com/summerprogram2019/AnPai/wiki/SRS-Review-Summary "Title") page.
 
 # Introduction
 ## Brief
