@@ -135,6 +135,7 @@ The development of the app required thorough knowlege of the following languages
 The end user requires an android smartphone as well as basic skills and experience in using and downloading smart phone applications.
 
 # User Interface Prototype
+See the [User Interface Prototype](https://github.com/summerprogram2019/AnPai/wiki/UserInterfacePrototype) page.
 
 # Requirments Table (optional)
 
