@@ -136,6 +136,3 @@ The end user requires an android smartphone as well as basic skills and experien
 
 # User Interface Prototype
 See the [User Interface Prototype](https://github.com/summerprogram2019/AnPai/wiki/User-Interface-Prototype) page.
-
-# Requirments Table (optional)
-
