@@ -1,8 +1,4 @@
-# Home
-
-We are AnPai
-
-## Menu Translation
+# Menu Translation
 
 ### 1.**斜杠先生（Mr.XieGang）**
 粉丝（vermicelli）
