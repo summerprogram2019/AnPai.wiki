@@ -32,7 +32,8 @@ In this section, the deployment diagram will be constructed for the overall syst
 ## Class/Site Diagram
 
 ## Behaviours: Sequence Diagram
-![](https://github.com/summerprogram2019/AnPai/blob/master/images/Basic%20Sequence%20Diagram.pdf)
+
+![](https://github.com/summerprogram2019/AnPai/images/Basic Sequence Diagram.pdf)
 
 ## Persistence
 
