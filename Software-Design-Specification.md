@@ -29,10 +29,10 @@ A deployment diagram is a diagram that shows the configuration of run-time proce
 
 In this section, the deployment diagram will be constructed for the overall system. Providing a systematic diagram of the overall system.
 
-
 ## Class/Site Diagram
 
 ## Behaviours: Sequence Diagram
+![](https://github.com/summerprogram2019/AnPai/blob/master/images/Basic%20Sequence%20Diagram.pdf)
 
 ## Persistence
 
