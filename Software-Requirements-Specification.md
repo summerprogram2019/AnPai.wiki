@@ -81,12 +81,6 @@ Global positioning is available in the early stages of development, but only to 
 # Use Cases
 ## Actor and Stakeholder Table
 
-## Main Use-Case Diagram
-
-## Use Case 1
-
-## Use Case ...
-
 # User Stories
 ## Student 1
 David is a 22-year-old international student studying in china. David was out one night sitting in a bar, he was trying to order but the language barrier was a problem. The waiter showed him AnPai to download, to make ordering items off the chinese menu easier.
