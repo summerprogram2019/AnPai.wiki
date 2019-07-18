@@ -81,6 +81,17 @@ Global positioning is available in the early stages of development, but only to 
 # Use Cases
 ## Actor and Stakeholder Table
 
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
+| Name of Actor | Stakeholder Classification | Description                                                                                                                         |
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
+| Main User     | Public Actor               | The main user will use the app to discover restaurants, write reviews and comments, and suggest menu translations                   |
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
+| Translator    | Public Actor               | This user will be either a volunteer or a paid employee that translates the restaurant menus                                        |
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
+| Guest         | Public Actor               | This user will not be required to create an account and they can read reviews and menu translations but cannot participate in these |
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
+|               |                            |                                                                                                                                     |
++---------------+----------------------------+-------------------------------------------------------------------------------------------------------------------------------------+
 # User Stories
 ## Student 1
 David is a 22-year-old international student studying in china. David was out one night sitting in a bar, he was trying to order but the language barrier was a problem. The waiter showed him AnPai to download, to make ordering items off the chinese menu easier.
